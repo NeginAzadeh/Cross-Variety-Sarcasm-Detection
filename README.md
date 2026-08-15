@@ -27,13 +27,13 @@ It includes:
 |  |- baseline_roberta_large/      # RoBERTa-large encoder baseline
 |  |- baseline_distilbert/         # DistilBERT multilingual baseline
 |  |- baseline_mistral/            # Mistral decoder baseline (QLoRA)
-|  |- dataset_translated/          # RoBERTa + custom heads (cnn/attn_pool)
+|  |- dataset_translated/          # RoBERTa + custom heads (CNN/attention pooling)
 |  |- dataset_translated_vaat/     # RoBERTa + custom heads + VAAT
-|  |- dataset/                     # main train/valid CSVs
-|  |- eval_macro_f1.py             # generic metrics script
-|  `- multi_prompt_inference.py    # classifier-level multi-template inference
-|- plots/                          # generated charts and summaries
-|- output_models/                  # example saved checkpoints
+|  |- dataset/                     # Main train/validation CSVs
+|  |- eval_macro_f1.py             # Generic evaluation script
+|  `- multi_prompt_inference.py    # Multi-template inference
+|- plots/                          # Evaluation plots and summaries
+|- original article/               # Reference research paper
 |- requirements.txt
 `- requirements-colab.txt
 ```
