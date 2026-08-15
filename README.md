@@ -1,4 +1,4 @@
-# Sarcasm Detection NLP (BESSTIE-based)
+# Cross-Variety Sarcasm Detection (BESSTIE-based)
 
 This repository contains multiple training and inference pipelines for **binary sarcasm/sentiment classification** on BESSTIE-style data (text, label, variety, source, task).  
 It includes:
