@@ -246,7 +246,7 @@ python3 src/eval_macro_f1.py \
 
 ```bash
 python3 src/multi_prompt_inference.py \
-  --checkpoint_dir output_models/1 \
+  --checkpoint_dir path/to/trained/checkpoint \
   --input_file src/dataset/valid.csv \
   --output_file src/multi_prompt_predictions.csv \
   --aggregation weighted_mean \
