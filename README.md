@@ -76,7 +76,7 @@ Current dataset stats in `src/dataset`:
 ### Install
 
 ```bash
-cd /path/to/sarcasm-detection-nlp
+cd /path/to/Cross-Variety-Sarcasm-Detection
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -U pip
